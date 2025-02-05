@@ -31,10 +31,13 @@ yarn-error.*
 
 # local env files
 .env*.local
+.env
 
 # typescript
 *.tsbuildinfo
 
 app-example
-.env
+secrets
+./secrets
+secrets.ts
 !.env.sample
