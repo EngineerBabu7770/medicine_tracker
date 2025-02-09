@@ -31,7 +31,6 @@ yarn-error.*
 
 # local env files
 .env*.local
-.env
 
 # typescript
 *.tsbuildinfo
@@ -40,4 +39,6 @@ app-example
 secrets
 ./secrets
 secrets.ts
+config.bat
+.env
 !.env.sample
